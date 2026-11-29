@@ -2,7 +2,7 @@
 
 Source: next-move
 Version: 0.2.0
-Program count: 41
+Program count: 42
 Last generated for Gem upload. Prefer this file (or resources-for-gem.pdf) over resources.json for conversational grounding.
 
 ## How the Gem should use this catalog
@@ -80,10 +80,11 @@ Last generated for Gem upload. Prefer this file (or resources-for-gem.pdf) over 
 35. Skandalaris In-Residence / IdeaBounce — id `skandalaris-ideabounce`
 36. Skandalaris Venture Competition (SVC) — id `skandalaris-svc`
 37. Skandalaris Venture Development — id `skandalaris-vd`
-38. Trial-CARE — id `trial-care`
-39. VeritaScience — WashU + Deerfield — id `veritascience`
-40. Washington University Gap Fund — id `gap-fund`
-41. WashU Innovation — id `washu-innovation`
+38. Third Coast Foundry — id `third-coast-foundry`
+39. Trial-CARE — id `trial-care`
+40. VeritaScience — WashU + Deerfield — id `veritascience`
+41. Washington University Gap Fund — id `gap-fund`
+42. WashU Innovation — id `washu-innovation`
 
 ---
 
@@ -208,7 +209,7 @@ SOURCE URLS:
 ID: biogenerator-connect
 ORGANIZATION: BioGenerator Ventures
 OFFICIAL URL: https://www.biostl.org/events/startup-connect/
-CONTACT: aj@biogeneratorventures.com
+CONTACT: info@biogeneratorventures.com
 LOCATION: st-louis
 SCOPE: regional
 NEEDS ADDRESSED: industry-connections
@@ -2168,6 +2169,63 @@ PROBLEMS SOLVED:
 SOURCE URLS:
 - https://skandalaris.wustl.edu/resource/venture-development/
 - https://skandalaris.wustl.edu/programs/
+
+---
+
+## PROGRAM: Third Coast Foundry
+
+ID: third-coast-foundry
+ORGANIZATION: Polsky Center for Entrepreneurship and Innovation, University of Chicago · WashU Office of Technology Management
+OFFICIAL URL: https://otm.wustl.edu/third-coast-foundry/
+CONTACT: ThirdCoastFoundry@wustl.edu
+LOCATION: washu
+SCOPE: washu
+NEEDS ADDRESSED: startup-support, industry-connections
+INVENTION TYPES: broad
+DOMAINS: therapeutic, device, diagnostic, software, research-tool
+JOURNEY STAGES: s8, s9
+PRIORITY: second
+COMPANY REQUIRED: no
+DISCLOSURE TYPICALLY NEEDED: no
+STATUS: evergreen
+LAST VERIFIED: 2026-11-29
+MODALITY LOCK: none
+CONTEXT GATE: none
+
+WHAT YOU GET:
+Short-term coworking, a reservable conference room, and event space (up to 45 people) at 625 Second Street in San Francisco, plus investor and partner meetings and curated introductions. Eight Midwest universities share the space; the Polsky Center at the University of Chicago runs it.
+
+WHY AN INVESTIGATOR MIGHT CARE:
+A Bay Area place for a WashU spinout to meet investors and partners without moving the company out of the Midwest.
+
+USEFUL WHEN:
+- A WashU spinout is raising capital or building partnerships outside St. Louis
+- Founders, faculty, students, or staff need a short Bay Area base for investor or partner meetings
+
+NOT FOR (do not recommend when):
+- An early idea with no company or partnership hypothesis
+- A day-to-day St. Louis office or a grant program
+
+ELIGIBILITY:
+WashU-affiliated founders, faculty, students, staff, and approved partners. Access, reservations, and programming requests go through the interest form on the OTM page; room requests need at least two weeks of notice. Other inquiries: ThirdCoastFoundry@wustl.edu.
+
+CAVEATS:
+- WashU describes Third Coast Foundry as a two-year pilot. WashU joined as an inaugural member in March 2026.
+- Built for short, scheduled visits, not a permanent office. Priority goes to startup, investor, translational, and partner uses.
+
+ACADEMIC RETURNS:
+- investor and partner meetings outside St. Louis
+- a short-term Bay Area workspace for a WashU team
+
+PROBLEMS SOLVED:
+- startup
+- investors
+- networking
+
+SOURCE URLS:
+- https://otm.wustl.edu/third-coast-foundry/
+- https://polsky.uchicago.edu/third-coast-foundry/
+- https://source.washu.edu/2026/03/washu-joins-third-coast-foundry/
 
 ---
 
