@@ -1,6 +1,6 @@
 import type { Resource } from "../types/navigator";
 
-const VERIFIED = "2026-11-22";
+const VERIFIED = "2026-11-29";
 
 // Resource grouping metadata rules:
 // - needs: tag only capabilities the resource directly provides; prefer 1, max 2 except unusually integrated programs.
@@ -1709,7 +1709,7 @@ export const resources: Resource[] = [
     investigatorReturns: ["customer discovery after Phase I"],
     nextStates: ["s8", "s9"],
     status: "evergreen",
-    nextDeadline: "2026-12-18 (2027 cohort 1 request; verify)",
+    nextDeadline: "2027-01-08 (2027 cohort 1 request; cohort 2 request Feb 19, 2027)",
     lastVerified: VERIFIED,
     sourceUrls: ["https://seed.nih.gov/I-Corps-at-NIH"],
     contact: "icorps@mail.nih.gov",
