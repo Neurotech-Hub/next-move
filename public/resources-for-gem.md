@@ -104,7 +104,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -165,7 +165,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: closed_verify
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -221,7 +221,7 @@ COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
 NEXT DEADLINE: 2027-09-08 (Startup Connect 2027; invite-only)
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -273,7 +273,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -333,7 +333,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: closed_verify
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: therapeutic
 CONTEXT GATE: none
 
@@ -391,7 +391,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -448,7 +448,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: therapeutic
 CONTEXT GATE: none
 
@@ -514,7 +514,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -567,7 +567,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -621,7 +621,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: yes
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -675,7 +675,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: only when context includes emergency-care
 
@@ -733,7 +733,7 @@ COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
 NEXT DEADLINE: 2026-12-08 (invited full proposals; verify)
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -792,7 +792,7 @@ COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
 NEXT DEADLINE: 2027-01-08 (2027 cohort 1 request; cohort 2 request Feb 19, 2027)
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -843,7 +843,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -905,7 +905,7 @@ COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
 NEXT DEADLINE: 2027-01-11 (JIT: application system reopens Dec 11, 2026 after upgrade; Nov 10 was the last 2026 date)
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -968,7 +968,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: only when context includes industry-collaboration, industry-sponsored-research
 
@@ -1028,7 +1028,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: only when context includes digital-health, mhealth
 
@@ -1086,7 +1086,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1138,7 +1138,7 @@ COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
 NEXT DEADLINE: 2027-02-05 (April 2027 cycle, 11:59 pm; portal reopens early December 2026)
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1193,7 +1193,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1247,7 +1247,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: closed_verify
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: therapeutic
 CONTEXT GATE: none
 
@@ -1308,7 +1308,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1359,7 +1359,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1414,7 +1414,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1467,7 +1467,7 @@ COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
 NEXT DEADLINE: 2027-01-05 (NIH SBIR/STTR standard due date; parent NOFOs PA-27-100 / PA-27-102)
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1526,7 +1526,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: device
 CONTEXT GATE: none
 
@@ -1581,7 +1581,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1632,7 +1632,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1686,7 +1686,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1745,7 +1745,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: yes
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1798,7 +1798,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: yes
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1856,7 +1856,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: yes
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1908,7 +1908,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1962,7 +1962,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: only when context includes cancer
 
@@ -1981,7 +1981,7 @@ NOT FOR (do not recommend when):
 - Assume a standing open call or fixed award amount without checking the current RFA
 
 ELIGIBILITY:
-Siteman membership and cycle-specific eligibility apply. Current RFA terms should be checked before routing an investigator to the program.
+Siteman membership and cycle-specific eligibility apply. Current RFA terms should be checked before routing an investigator to the program. The current cycle is closed; the SIP page says the 2027 Cycle 1 RFA will be released in February 2027.
 
 CAVEATS:
 - This is cancer-research pilot funding, not a startup program.
@@ -2022,7 +2022,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -2078,12 +2078,13 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+NEXT DEADLINE: 2027-02-03 (Spring 2027 initial application, 5:00 p.m. CT; applications open in January)
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
 WHAT YOU GET:
-Competition awards. Fall 2026 materials describe an awards pool of up to $25,000, subject to limits per startup.
+Competition awards. Spring 2027 materials describe up to $25,000 in awards (Innovator $2,000, Disruptor up to $5,000, Catalyst up to $10,000); the maximum to any one startup idea across SVC cycles is $10,000.
 
 WHY AN INVESTIGATOR MIGHT CARE:
 Can provide venture validation and money for an eligible student or recent-alumni venture that does not rely on university IP. It should normally be suppressed for a faculty WashU-IP invention.
@@ -2132,7 +2133,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -2188,7 +2189,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -2245,7 +2246,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: only when context includes multicenter-trial
 
@@ -2303,7 +2304,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: therapeutic
 CONTEXT GATE: none
 
@@ -2364,7 +2365,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: yes
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -2423,7 +2424,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-11-29
+LAST VERIFIED: 2026-12-06
 MODALITY LOCK: none
 CONTEXT GATE: none
 

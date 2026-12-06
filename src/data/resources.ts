@@ -1,6 +1,6 @@
 import type { Resource } from "../types/navigator";
 
-const VERIFIED = "2026-11-29";
+const VERIFIED = "2026-12-06";
 
 // Resource grouping metadata rules:
 // - needs: tag only capabilities the resource directly provides; prefer 1, max 2 except unusually integrated programs.
@@ -874,7 +874,7 @@ export const resources: Resource[] = [
       "Assume a standing open call or fixed award amount without checking the current RFA",
     ],
     eligibility:
-      "Siteman membership and cycle-specific eligibility apply. Current RFA terms should be checked before routing an investigator to the program.",
+      "Siteman membership and cycle-specific eligibility apply. Current RFA terms should be checked before routing an investigator to the program. The current cycle is closed; the SIP page says the 2027 Cycle 1 RFA will be released in February 2027.",
     requiresDisclosure: false,
     companyRequired: false,
     funding: "Pilot funding; amount and categories are cycle-specific",
@@ -1179,7 +1179,7 @@ export const resources: Resource[] = [
     states: ["s8"],
     problemsSolved: ["startup", "competition"],
     whatYouGet:
-      "Competition awards. Fall 2026 materials describe an awards pool of up to $25,000, subject to limits per startup.",
+      "Competition awards. Spring 2027 materials describe up to $25,000 in awards (Innovator $2,000, Disruptor up to $5,000, Catalyst up to $10,000); the maximum to any one startup idea across SVC cycles is $10,000.",
     whyYouMightCare:
       "Can provide venture validation and money for an eligible student or recent-alumni venture that does not rely on university IP. It should normally be suppressed for a faculty WashU-IP invention.",
     usefulWhen: [
@@ -1200,7 +1200,7 @@ export const resources: Resource[] = [
     investigatorReturns: ["venture validation — only if you are actually eligible"],
     nextStates: ["s8"],
     status: "evergreen_program_verify_current_call",
-    nextDeadline: null,
+    nextDeadline: "2027-02-03 (Spring 2027 initial application, 5:00 p.m. CT; applications open in January)",
     lastVerified: VERIFIED,
     sourceUrls: [
       "https://skandalaris.wustl.edu/program/skandalaris-venture-competition/",
