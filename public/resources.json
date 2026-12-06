@@ -1,7 +1,7 @@
 {
   "source": "next-move",
   "version": "0.2.0",
-  "resourceCount": 42,
+  "resourceCount": 44,
   "usage": {
     "json": "Fetch this file from the deployed site. Botpress Execute Code can filter rows; do not RAG-search this blob as one document.",
     "csv": "Import into a Botpress Table (one row per program). Use | -separated array columns for filters.",
@@ -3008,6 +3008,148 @@
       "purposes": [
         "expertise",
         "company"
+      ]
+    },
+    {
+      "id": "di2-research-support",
+      "type": "resource",
+      "title": "DI2 Accelerator Research Support Services",
+      "organization": "Digital Intelligence & Innovation Accelerator, WashU",
+      "url": "https://di2accelerator.wustl.edu/how-we-can-help/dss/",
+      "internality": "washu",
+      "needs": [
+        "build-test",
+        "expertise-mentorship"
+      ],
+      "inventionTypes": [
+        "software-digital"
+      ],
+      "locations": [
+        "washu"
+      ],
+      "domains": [
+        "software",
+        "algorithm"
+      ],
+      "states": [
+        "s2",
+        "s3",
+        "s9"
+      ],
+      "problemsSolved": [
+        "prototype",
+        "engineering",
+        "technical-development"
+      ],
+      "whatYouGet": "Software, data, and AI engineering for WashU faculty research. Digital Solutions builds custom apps, dashboards, databases, and data tools, including proof-of-concept prototypes and public-facing interfaces. Intelligent Solutions consults on applied data science, statistics, AI, and GeoAI, including method fit and model development. Computation Solutions supports WashU high-performance computing and the infrastructure large-scale AI models need.",
+      "whyYouMightCare": "A faculty team can get solution architects and technical project managers for a digital tool — an early prototype that can strengthen a grant, or a public-facing interface policymakers, community partners, or the public can use — without forming a company.",
+      "usefulWhen": [
+        "You need a proof-of-concept app, dashboard, database, or other digital prototype",
+        "You want help choosing or building an AI, statistics, or GeoAI method on your own data",
+        "A digital project needs a public-facing tool people outside the lab can use"
+      ],
+      "notFor": [
+        "Patent strategy, licensing, or startup financing",
+        "FDA device review or clinical-trial regulatory operations"
+      ],
+      "eligibility": "WashU faculty and their research teams. DI2 supports projects that are exploratory, grant-funded, or still seeking support.",
+      "requiresDisclosure": false,
+      "companyRequired": false,
+      "funding": null,
+      "caveats": [
+        "Support is grouped as Digital Solutions, Intelligent Solutions, and Computation Solutions. The page says many projects draw on more than one, and DI2 will help choose the mix.",
+        "The Eligibility and Costs section does not list a fee, rate, or award amount."
+      ],
+      "investigatorReturns": [
+        "an early digital prototype that can strengthen a grant application",
+        "custom software, data engineering, or applied AI on the project",
+        "a public-facing interface people outside the lab can use"
+      ],
+      "nextStates": [
+        "s3",
+        "s9"
+      ],
+      "status": "evergreen",
+      "nextDeadline": null,
+      "lastVerified": "2026-12-06",
+      "sourceUrls": [
+        "https://di2accelerator.wustl.edu/how-we-can-help/dss/"
+      ],
+      "contact": "di2accelerator@wustl.edu",
+      "priority": "second",
+      "purposes": [
+        "expertise",
+        "research"
+      ]
+    },
+    {
+      "id": "fda-breakthrough-devices",
+      "type": "resource",
+      "title": "FDA Breakthrough Devices Program",
+      "organization": "U.S. Food and Drug Administration (CDRH)",
+      "url": "https://www.fda.gov/medical-devices/how-study-and-market-your-device/breakthrough-devices-program",
+      "internality": "federal",
+      "needs": [
+        "expertise-mentorship"
+      ],
+      "inventionTypes": [
+        "devices-diagnostics"
+      ],
+      "locations": [
+        "national"
+      ],
+      "domains": [
+        "device",
+        "diagnostic"
+      ],
+      "states": [
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "problemsSolved": [
+        "regulatory"
+      ],
+      "whatYouGet": "A voluntary program for certain medical devices and device-led combination products. Designated sponsors can interact with FDA experts during premarket development — sprint discussions, a data development plan discussion, and clinical protocol agreement — and receive prioritized review of later Q-Submissions, Investigational Device Exemption (IDE) applications, and marketing submissions (premarket approval, 510(k), or De Novo).",
+      "whyYouMightCare": "A qualifying device can get earlier FDA feedback and prioritized review while development is still underway. Marketing authorization still requires the FDA standards for device safety and effectiveness.",
+      "usefulWhen": [
+        "A device may provide more effective treatment or diagnosis of a life-threatening or irreversibly debilitating condition",
+        "You are planning regulatory evidence and want FDA feedback before a premarket approval, 510(k), or De Novo submission",
+        "You want prioritized review of an IDE or marketing submission for a device that can meet the designation criteria"
+      ],
+      "notFor": [
+        "A device that is not intended to treat or diagnose a life-threatening or irreversibly debilitating disease or condition. The page points those sponsors toward the Safer Technologies Program",
+        "A WashU service that writes an IRB, IDE, or marketing submission, or a source of funding",
+        "A guarantee of marketing authorization"
+      ],
+      "eligibility": "Devices subject to a premarket approval application, a 510(k), or a De Novo request. The device must provide for more effective treatment or diagnosis of a life-threatening or irreversibly debilitating human disease or condition, and meet at least one of: breakthrough technology, no approved or cleared alternatives, significant advantages over existing approved or cleared alternatives, or availability in the best interest of patients. The sponsor may request designation any time before the marketing submission, as a Q-Submission whose only request is the designation. The page says that Q-Submission can be sent through the CDRH Customer Collaboration Portal.",
+      "requiresDisclosure": false,
+      "companyRequired": false,
+      "funding": null,
+      "caveats": [
+        "Voluntary. The program replaces the Expedited Access Pathway and Priority Review for medical devices. Devices granted designation under the Expedited Access Pathway are part of this program.",
+        "The FDA intends to request any other information needed within 30 days, and to grant or deny within 60 calendar days of receiving the request. If needed information does not arrive promptly, the FDA may deny the request.",
+        "Before marketing authorization, the FDA generally cannot publicly disclose a designation request or decision unless the sponsor does. Counts on the page are as of June 30, 2026, and do not cover a full fiscal year 2026: 1,320 designations granted (1,299 CDRH and 21 CBER) and 210 marketing authorizations (205 CDRH and 5 CBER)."
+      ],
+      "investigatorReturns": [
+        "FDA feedback on device development before a marketing submission",
+        "prioritized review of Q-Submissions, IDEs, and marketing submissions",
+        "a designation decision the FDA aims to issue within 60 calendar days"
+      ],
+      "nextStates": [
+        "s7",
+        "s8"
+      ],
+      "status": "evergreen",
+      "nextDeadline": null,
+      "lastVerified": "2026-12-06",
+      "sourceUrls": [
+        "https://www.fda.gov/medical-devices/how-study-and-market-your-device/breakthrough-devices-program"
+      ],
+      "contact": "BreakthroughDevicesProgram@fda.hhs.gov",
+      "priority": "second",
+      "purposes": [
+        "expertise"
       ]
     }
   ]

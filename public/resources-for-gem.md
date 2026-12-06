@@ -2,7 +2,7 @@
 
 Source: next-move
 Version: 0.2.0
-Program count: 42
+Program count: 44
 Last generated for Gem upload. Prefer this file (or resources-for-gem.pdf) over resources.json for conversational grounding.
 
 ## How the Gem should use this catalog
@@ -52,39 +52,41 @@ Last generated for Gem upload. Prefer this file (or resources-for-gem.pdf) over 
 7. Center for Drug Discovery (CDD) — id `center-drug-discovery`
 8. Cortex SQ1 Ignite / Bootcamp — id `cortex-ignite`
 9. Cultivation Capital — Life Sciences & Health Tech — id `cultivation-capital`
-10. Domain Expert Program (DEP) — id `dep`
-11. Emergency Care Research Core (ECRC) — id `ecrc`
-12. Hope Center for Neurological Disorders — id `hope-center`
-13. I-Corps at NIH — id `nih-icorps`
-14. ICTS Regulatory Support Center (RSC) — id `icts-regulatory-support`
-15. ICTS Research Forum + CTRFP / Just-In-Time funding — id `icts`
-16. Joint Research Office for Contracts (JROC) — id `jroc`
-17. mHealth Research Core (mHRC) — id `mhealth-research-core`
-18. Missouri SBDC FAST / SBIR-STTR assistance — id `missouri-sbdc`
-19. Missouri Technology Corporation IDEA Fund — id `mtc-idea`
-20. NCATS Small Business Programs — id `ncats-sbir`
-21. Needleman Program (NPIC) — id `needleman-npic`
-22. NEURO360 / regional neuroscience innovation network — id `neuro360`
-23. Neurotech Hub — id `neurotech-hub`
-24. NIA Small Business — Alzheimer’s / ADRD and aging — id `nia-sbir`
-25. NIH SBIR/STTR small-business funding — id `nih-ninds-sbir`
-26. NINDS Translational Devices + Small Business Program — id `ninds-devices`
-27. NSF I-Corps — id `nsf-icorps`
-28. Osage University Partners (OUP) — id `oup`
-29. OTM — invention disclosure, evaluation, IP and licensing — id `otm-core`
-30. OTM Experts-in-Residence (XiR) — id `xir`
-31. OTM New Ventures / Entrepreneur-in-Residence — id `otm-eir`
-32. OTM Quick Start License — id `quick-start-license`
-33. RiverVest Venture Partners — id `rivervest`
-34. Siteman Investment Program Research Development Awards (SIP RDA) — id `siteman-sip-rda`
-35. Skandalaris In-Residence / IdeaBounce — id `skandalaris-ideabounce`
-36. Skandalaris Venture Competition (SVC) — id `skandalaris-svc`
-37. Skandalaris Venture Development — id `skandalaris-vd`
-38. Third Coast Foundry — id `third-coast-foundry`
-39. Trial-CARE — id `trial-care`
-40. VeritaScience — WashU + Deerfield — id `veritascience`
-41. Washington University Gap Fund — id `gap-fund`
-42. WashU Innovation — id `washu-innovation`
+10. DI2 Accelerator Research Support Services — id `di2-research-support`
+11. Domain Expert Program (DEP) — id `dep`
+12. Emergency Care Research Core (ECRC) — id `ecrc`
+13. FDA Breakthrough Devices Program — id `fda-breakthrough-devices`
+14. Hope Center for Neurological Disorders — id `hope-center`
+15. I-Corps at NIH — id `nih-icorps`
+16. ICTS Regulatory Support Center (RSC) — id `icts-regulatory-support`
+17. ICTS Research Forum + CTRFP / Just-In-Time funding — id `icts`
+18. Joint Research Office for Contracts (JROC) — id `jroc`
+19. mHealth Research Core (mHRC) — id `mhealth-research-core`
+20. Missouri SBDC FAST / SBIR-STTR assistance — id `missouri-sbdc`
+21. Missouri Technology Corporation IDEA Fund — id `mtc-idea`
+22. NCATS Small Business Programs — id `ncats-sbir`
+23. Needleman Program (NPIC) — id `needleman-npic`
+24. NEURO360 / regional neuroscience innovation network — id `neuro360`
+25. Neurotech Hub — id `neurotech-hub`
+26. NIA Small Business — Alzheimer’s / ADRD and aging — id `nia-sbir`
+27. NIH SBIR/STTR small-business funding — id `nih-ninds-sbir`
+28. NINDS Translational Devices + Small Business Program — id `ninds-devices`
+29. NSF I-Corps — id `nsf-icorps`
+30. Osage University Partners (OUP) — id `oup`
+31. OTM — invention disclosure, evaluation, IP and licensing — id `otm-core`
+32. OTM Experts-in-Residence (XiR) — id `xir`
+33. OTM New Ventures / Entrepreneur-in-Residence — id `otm-eir`
+34. OTM Quick Start License — id `quick-start-license`
+35. RiverVest Venture Partners — id `rivervest`
+36. Siteman Investment Program Research Development Awards (SIP RDA) — id `siteman-sip-rda`
+37. Skandalaris In-Residence / IdeaBounce — id `skandalaris-ideabounce`
+38. Skandalaris Venture Competition (SVC) — id `skandalaris-svc`
+39. Skandalaris Venture Development — id `skandalaris-vd`
+40. Third Coast Foundry — id `third-coast-foundry`
+41. Trial-CARE — id `trial-care`
+42. VeritaScience — WashU + Deerfield — id `veritascience`
+43. Washington University Gap Fund — id `gap-fund`
+44. WashU Innovation — id `washu-innovation`
 
 ---
 
@@ -605,6 +607,63 @@ SOURCE URLS:
 
 ---
 
+## PROGRAM: DI2 Accelerator Research Support Services
+
+ID: di2-research-support
+ORGANIZATION: Digital Intelligence & Innovation Accelerator, WashU
+OFFICIAL URL: https://di2accelerator.wustl.edu/how-we-can-help/dss/
+CONTACT: di2accelerator@wustl.edu
+LOCATION: washu
+SCOPE: washu
+NEEDS ADDRESSED: build-test, expertise-mentorship
+INVENTION TYPES: software-digital
+DOMAINS: software, algorithm
+JOURNEY STAGES: s2, s3, s9
+PRIORITY: second
+COMPANY REQUIRED: no
+DISCLOSURE TYPICALLY NEEDED: no
+STATUS: evergreen
+LAST VERIFIED: 2026-12-06
+MODALITY LOCK: none
+CONTEXT GATE: none
+
+WHAT YOU GET:
+Software, data, and AI engineering for WashU faculty research. Digital Solutions builds custom apps, dashboards, databases, and data tools, including proof-of-concept prototypes and public-facing interfaces. Intelligent Solutions consults on applied data science, statistics, AI, and GeoAI, including method fit and model development. Computation Solutions supports WashU high-performance computing and the infrastructure large-scale AI models need.
+
+WHY AN INVESTIGATOR MIGHT CARE:
+A faculty team can get solution architects and technical project managers for a digital tool — an early prototype that can strengthen a grant, or a public-facing interface policymakers, community partners, or the public can use — without forming a company.
+
+USEFUL WHEN:
+- You need a proof-of-concept app, dashboard, database, or other digital prototype
+- You want help choosing or building an AI, statistics, or GeoAI method on your own data
+- A digital project needs a public-facing tool people outside the lab can use
+
+NOT FOR (do not recommend when):
+- Patent strategy, licensing, or startup financing
+- FDA device review or clinical-trial regulatory operations
+
+ELIGIBILITY:
+WashU faculty and their research teams. DI2 supports projects that are exploratory, grant-funded, or still seeking support.
+
+CAVEATS:
+- Support is grouped as Digital Solutions, Intelligent Solutions, and Computation Solutions. The page says many projects draw on more than one, and DI2 will help choose the mix.
+- The Eligibility and Costs section does not list a fee, rate, or award amount.
+
+ACADEMIC RETURNS:
+- an early digital prototype that can strengthen a grant application
+- custom software, data engineering, or applied AI on the project
+- a public-facing interface people outside the lab can use
+
+PROBLEMS SOLVED:
+- prototype
+- engineering
+- technical-development
+
+SOURCE URLS:
+- https://di2accelerator.wustl.edu/how-we-can-help/dss/
+
+---
+
 ## PROGRAM: Domain Expert Program (DEP)
 
 ID: dep
@@ -713,6 +772,63 @@ PROBLEMS SOLVED:
 
 SOURCE URLS:
 - https://research.washu.edu/core-facilities/ecrc/
+
+---
+
+## PROGRAM: FDA Breakthrough Devices Program
+
+ID: fda-breakthrough-devices
+ORGANIZATION: U.S. Food and Drug Administration (CDRH)
+OFFICIAL URL: https://www.fda.gov/medical-devices/how-study-and-market-your-device/breakthrough-devices-program
+CONTACT: BreakthroughDevicesProgram@fda.hhs.gov
+LOCATION: national
+SCOPE: federal
+NEEDS ADDRESSED: expertise-mentorship
+INVENTION TYPES: devices-diagnostics
+DOMAINS: device, diagnostic
+JOURNEY STAGES: s6, s7, s8
+PRIORITY: second
+COMPANY REQUIRED: no
+DISCLOSURE TYPICALLY NEEDED: no
+STATUS: evergreen
+LAST VERIFIED: 2026-12-06
+MODALITY LOCK: none
+CONTEXT GATE: none
+
+WHAT YOU GET:
+A voluntary program for certain medical devices and device-led combination products. Designated sponsors can interact with FDA experts during premarket development — sprint discussions, a data development plan discussion, and clinical protocol agreement — and receive prioritized review of later Q-Submissions, Investigational Device Exemption (IDE) applications, and marketing submissions (premarket approval, 510(k), or De Novo).
+
+WHY AN INVESTIGATOR MIGHT CARE:
+A qualifying device can get earlier FDA feedback and prioritized review while development is still underway. Marketing authorization still requires the FDA standards for device safety and effectiveness.
+
+USEFUL WHEN:
+- A device may provide more effective treatment or diagnosis of a life-threatening or irreversibly debilitating condition
+- You are planning regulatory evidence and want FDA feedback before a premarket approval, 510(k), or De Novo submission
+- You want prioritized review of an IDE or marketing submission for a device that can meet the designation criteria
+
+NOT FOR (do not recommend when):
+- A device that is not intended to treat or diagnose a life-threatening or irreversibly debilitating disease or condition. The page points those sponsors toward the Safer Technologies Program
+- A WashU service that writes an IRB, IDE, or marketing submission, or a source of funding
+- A guarantee of marketing authorization
+
+ELIGIBILITY:
+Devices subject to a premarket approval application, a 510(k), or a De Novo request. The device must provide for more effective treatment or diagnosis of a life-threatening or irreversibly debilitating human disease or condition, and meet at least one of: breakthrough technology, no approved or cleared alternatives, significant advantages over existing approved or cleared alternatives, or availability in the best interest of patients. The sponsor may request designation any time before the marketing submission, as a Q-Submission whose only request is the designation. The page says that Q-Submission can be sent through the CDRH Customer Collaboration Portal.
+
+CAVEATS:
+- Voluntary. The program replaces the Expedited Access Pathway and Priority Review for medical devices. Devices granted designation under the Expedited Access Pathway are part of this program.
+- The FDA intends to request any other information needed within 30 days, and to grant or deny within 60 calendar days of receiving the request. If needed information does not arrive promptly, the FDA may deny the request.
+- Before marketing authorization, the FDA generally cannot publicly disclose a designation request or decision unless the sponsor does. Counts on the page are as of June 30, 2026, and do not cover a full fiscal year 2026: 1,320 designations granted (1,299 CDRH and 21 CBER) and 210 marketing authorizations (205 CDRH and 5 CBER).
+
+ACADEMIC RETURNS:
+- FDA feedback on device development before a marketing submission
+- prioritized review of Q-Submissions, IDEs, and marketing submissions
+- a designation decision the FDA aims to issue within 60 calendar days
+
+PROBLEMS SOLVED:
+- regulatory
+
+SOURCE URLS:
+- https://www.fda.gov/medical-devices/how-study-and-market-your-device/breakthrough-devices-program
 
 ---
 
