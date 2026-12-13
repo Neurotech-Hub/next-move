@@ -1,6 +1,6 @@
 import type { Resource } from "../types/navigator";
 
-const VERIFIED = "2026-12-06";
+const VERIFIED = "2026-12-13";
 
 // Resource grouping metadata rules:
 // - needs: tag only capabilities the resource directly provides; prefer 1, max 2 except unusually integrated programs.
@@ -703,7 +703,7 @@ export const resources: Resource[] = [
     ],
     nextStates: ["s2", "s3", "s4"],
     status: "evergreen_program_verify_current_call",
-    nextDeadline: "2026-12-08 (invited full proposals; verify)",
+    nextDeadline: null,
     lastVerified: VERIFIED,
     sourceUrls: ["https://hopecenter.wustl.edu/funding-awards/pilot-projects/"],
     contact: "HopeCenter@email.wustl.edu",
