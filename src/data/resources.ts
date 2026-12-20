@@ -2032,6 +2032,62 @@ export const resources: Resource[] = [
     priority: "second",
     purposes: ["expertise"],
   },
+  {
+    id: "cint",
+    type: "resource",
+    title: "Center for Innovation in Neuroscience and Technology (CINT)",
+    organization:
+      "Taylor Family Department of Neurosurgery, Washington University in St. Louis",
+    url: "https://neurosurgery.wustl.edu/center-for-innovation-in-neuroscience-and-technology-cint/",
+    internality: "washu",
+    needs: ["expertise-mentorship", "industry-connections"],
+    inventionTypes: ["devices-diagnostics"],
+    locations: ["washu"],
+    domains: ["device"],
+    states: ["s0", "s1", "s2", "s3", "s4"],
+    problemsSolved: ["education", "prototype", "collaboration"],
+    whatYouGet:
+      "A WashU center that creates a collaborative environment to develop novel neuro-medical technologies, educates staff and students in idea generation, valuation, development, and application, and connects academia with industry. Leadership listed on the page is Guy Genin, PhD, Eric C. Leuthardt, MD, MBA (Director), and Daniel Moran, PhD. The annual CINT Innovation Fellowship (also called the Innovation in Neurotech Fellowship) is an educational program that bridges engineering and medicine: fellows design, draft, and create a prototype of an original device for clinical surgical practice under surgical and engineering faculty mentorship, work with surgical residents and PhD candidates, and learn innovation translation and intellectual-property processes.",
+    whyYouMightCare:
+      "A WashU door for neuro-medical device ideas that need idea generation, valuation, and a neurosurgery–engineering collaboration, plus an industry connection, without requiring a company. The fellowship is a structured way for eligible engineering students to prototype a clinical surgical device.",
+    usefulWhen: [
+      "A neuro-medical technology idea needs idea generation, valuation, development, or application support",
+      "You want a WashU connection between engineering and the practice of medicine, including neurosurgery",
+      "An eligible engineering student could apply to the CINT Innovation Fellowship to prototype an original clinical surgical device",
+    ],
+    notFor: [
+      "A general grant or investigator funding program — the pages do not list an award for faculty projects",
+      "Patent filing or licensing, which remain with OTM even though the fellowship teaches intellectual-property processes",
+      "Therapeutics, software-only tools, or work outside neuro-medical technologies",
+    ],
+    eligibility:
+      "The center page describes education for staff and students and does not publish a general investigator intake process. Questions go to Juliana Amaral Passipieri, PhD, Division Administrator for Neurotechnology. The 2027 CINT Innovation Fellowship application lists eligibility as rising third- or fourth-year full-time undergraduate engineering students and 2027 engineering graduates.",
+    requiresDisclosure: false,
+    companyRequired: false,
+    funding: null,
+    caveats: [
+      "The center page says applications are open for the 2027 CINT Innovation Fellowship. The linked application lists a January 15, 2027 deadline, program dates May 27–August 19, 2027, a $4,000 stipend, and a 40-hour-per-week time commitment. That deadline is for the student fellowship, not a center-wide investigator call.",
+      "The same application lists Notification of Award as March 12th, 2025, which does not match the 2027 cycle dates. Confirm current dates with the listed contact.",
+      "The center page reports 109 CINT Innovation Fellows trained, including 77 undergraduate engineering students and 33 neurosurgery fellows. It does not list investigator funding amounts.",
+    ],
+    investigatorReturns: [
+      "idea generation and valuation around neuro-medical technologies",
+      "neurosurgery–engineering collaboration on device development",
+      "a connection between academia and industry",
+      "a fellowship path for eligible engineering students to prototype a clinical surgical device",
+    ],
+    nextStates: ["s2", "s3", "s4"],
+    status: "evergreen",
+    nextDeadline: null,
+    lastVerified: VERIFIED,
+    sourceUrls: [
+      "https://neurosurgery.wustl.edu/center-for-innovation-in-neuroscience-and-technology-cint/",
+      "https://redcap.wustl.edu/redcap/surveys/?s=84YEY7JC7PARYJ3P",
+    ],
+    contact: "Juliana Amaral Passipieri, PhD · ajuliana@wustl.edu",
+    priority: "second",
+    purposes: ["expertise", "research"],
+  },
 ];
 
 export const resourceById = Object.fromEntries(
