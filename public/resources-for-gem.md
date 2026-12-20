@@ -2,7 +2,7 @@
 
 Source: next-move
 Version: 0.2.0
-Program count: 44
+Program count: 45
 Last generated for Gem upload. Prefer this file (or resources-for-gem.pdf) over resources.json for conversational grounding.
 
 ## How the Gem should use this catalog
@@ -50,43 +50,44 @@ Last generated for Gem upload. Prefer this file (or resources-for-gem.pdf) over 
 5. Bristol Myers Squibb–WashU neuroscience collaboration — id `bms-neuro`
 6. Center for Clinical Studies (CCS) — id `center-clinical-studies`
 7. Center for Drug Discovery (CDD) — id `center-drug-discovery`
-8. Cortex SQ1 Ignite / Bootcamp — id `cortex-ignite`
-9. Cultivation Capital — Life Sciences & Health Tech — id `cultivation-capital`
-10. DI2 Accelerator Research Support Services — id `di2-research-support`
-11. Domain Expert Program (DEP) — id `dep`
-12. Emergency Care Research Core (ECRC) — id `ecrc`
-13. FDA Breakthrough Devices Program — id `fda-breakthrough-devices`
-14. Hope Center for Neurological Disorders — id `hope-center`
-15. I-Corps at NIH — id `nih-icorps`
-16. ICTS Regulatory Support Center (RSC) — id `icts-regulatory-support`
-17. ICTS Research Forum + CTRFP / Just-In-Time funding — id `icts`
-18. Joint Research Office for Contracts (JROC) — id `jroc`
-19. mHealth Research Core (mHRC) — id `mhealth-research-core`
-20. Missouri SBDC FAST / SBIR-STTR assistance — id `missouri-sbdc`
-21. Missouri Technology Corporation IDEA Fund — id `mtc-idea`
-22. NCATS Small Business Programs — id `ncats-sbir`
-23. Needleman Program (NPIC) — id `needleman-npic`
-24. NEURO360 / regional neuroscience innovation network — id `neuro360`
-25. Neurotech Hub — id `neurotech-hub`
-26. NIA Small Business — Alzheimer’s / ADRD and aging — id `nia-sbir`
-27. NIH SBIR/STTR small-business funding — id `nih-ninds-sbir`
-28. NINDS Translational Devices + Small Business Program — id `ninds-devices`
-29. NSF I-Corps — id `nsf-icorps`
-30. Osage University Partners (OUP) — id `oup`
-31. OTM — invention disclosure, evaluation, IP and licensing — id `otm-core`
-32. OTM Experts-in-Residence (XiR) — id `xir`
-33. OTM New Ventures / Entrepreneur-in-Residence — id `otm-eir`
-34. OTM Quick Start License — id `quick-start-license`
-35. RiverVest Venture Partners — id `rivervest`
-36. Siteman Investment Program Research Development Awards (SIP RDA) — id `siteman-sip-rda`
-37. Skandalaris In-Residence / IdeaBounce — id `skandalaris-ideabounce`
-38. Skandalaris Venture Competition (SVC) — id `skandalaris-svc`
-39. Skandalaris Venture Development — id `skandalaris-vd`
-40. Third Coast Foundry — id `third-coast-foundry`
-41. Trial-CARE — id `trial-care`
-42. VeritaScience — WashU + Deerfield — id `veritascience`
-43. Washington University Gap Fund — id `gap-fund`
-44. WashU Innovation — id `washu-innovation`
+8. Center for Innovation in Neuroscience and Technology (CINT) — id `cint`
+9. Cortex SQ1 Ignite / Bootcamp — id `cortex-ignite`
+10. Cultivation Capital — Life Sciences & Health Tech — id `cultivation-capital`
+11. DI2 Accelerator Research Support Services — id `di2-research-support`
+12. Domain Expert Program (DEP) — id `dep`
+13. Emergency Care Research Core (ECRC) — id `ecrc`
+14. FDA Breakthrough Devices Program — id `fda-breakthrough-devices`
+15. Hope Center for Neurological Disorders — id `hope-center`
+16. I-Corps at NIH — id `nih-icorps`
+17. ICTS Regulatory Support Center (RSC) — id `icts-regulatory-support`
+18. ICTS Research Forum + CTRFP / Just-In-Time funding — id `icts`
+19. Joint Research Office for Contracts (JROC) — id `jroc`
+20. mHealth Research Core (mHRC) — id `mhealth-research-core`
+21. Missouri SBDC FAST / SBIR-STTR assistance — id `missouri-sbdc`
+22. Missouri Technology Corporation IDEA Fund — id `mtc-idea`
+23. NCATS Small Business Programs — id `ncats-sbir`
+24. Needleman Program (NPIC) — id `needleman-npic`
+25. NEURO360 / regional neuroscience innovation network — id `neuro360`
+26. Neurotech Hub — id `neurotech-hub`
+27. NIA Small Business — Alzheimer’s / ADRD and aging — id `nia-sbir`
+28. NIH SBIR/STTR small-business funding — id `nih-ninds-sbir`
+29. NINDS Translational Devices + Small Business Program — id `ninds-devices`
+30. NSF I-Corps — id `nsf-icorps`
+31. Osage University Partners (OUP) — id `oup`
+32. OTM — invention disclosure, evaluation, IP and licensing — id `otm-core`
+33. OTM Experts-in-Residence (XiR) — id `xir`
+34. OTM New Ventures / Entrepreneur-in-Residence — id `otm-eir`
+35. OTM Quick Start License — id `quick-start-license`
+36. RiverVest Venture Partners — id `rivervest`
+37. Siteman Investment Program Research Development Awards (SIP RDA) — id `siteman-sip-rda`
+38. Skandalaris In-Residence / IdeaBounce — id `skandalaris-ideabounce`
+39. Skandalaris Venture Competition (SVC) — id `skandalaris-svc`
+40. Skandalaris Venture Development — id `skandalaris-vd`
+41. Third Coast Foundry — id `third-coast-foundry`
+42. Trial-CARE — id `trial-care`
+43. VeritaScience — WashU + Deerfield — id `veritascience`
+44. Washington University Gap Fund — id `gap-fund`
+45. WashU Innovation — id `washu-innovation`
 
 ---
 
@@ -497,6 +498,67 @@ SOURCE URLS:
 - https://cdd.wustl.edu/funding/pilot-grant/
 - https://cdd.wustl.edu/funding/quikstart-grant/
 - https://research.washu.edu/core-facilities/high-throughput-screening-center/
+
+---
+
+## PROGRAM: Center for Innovation in Neuroscience and Technology (CINT)
+
+ID: cint
+ORGANIZATION: Taylor Family Department of Neurosurgery, Washington University in St. Louis
+OFFICIAL URL: https://neurosurgery.wustl.edu/center-for-innovation-in-neuroscience-and-technology-cint/
+CONTACT: Juliana Amaral Passipieri, PhD · ajuliana@wustl.edu
+LOCATION: washu
+SCOPE: washu
+NEEDS ADDRESSED: expertise-mentorship, industry-connections
+INVENTION TYPES: devices-diagnostics
+DOMAINS: device
+JOURNEY STAGES: s0, s1, s2, s3, s4
+PRIORITY: second
+COMPANY REQUIRED: no
+DISCLOSURE TYPICALLY NEEDED: no
+STATUS: evergreen
+LAST VERIFIED: 2026-12-20
+MODALITY LOCK: none
+CONTEXT GATE: none
+
+WHAT YOU GET:
+A WashU center that creates a collaborative environment to develop novel neuro-medical technologies, educates staff and students in idea generation, valuation, development, and application, and connects academia with industry. Leadership listed on the page is Guy Genin, PhD, Eric C. Leuthardt, MD, MBA (Director), and Daniel Moran, PhD. The annual CINT Innovation Fellowship (also called the Innovation in Neurotech Fellowship) is an educational program that bridges engineering and medicine: fellows design, draft, and create a prototype of an original device for clinical surgical practice under surgical and engineering faculty mentorship, work with surgical residents and PhD candidates, and learn innovation translation and intellectual-property processes.
+
+WHY AN INVESTIGATOR MIGHT CARE:
+A WashU door for neuro-medical device ideas that need idea generation, valuation, and a neurosurgery–engineering collaboration, plus an industry connection, without requiring a company. The fellowship is a structured way for eligible engineering students to prototype a clinical surgical device.
+
+USEFUL WHEN:
+- A neuro-medical technology idea needs idea generation, valuation, development, or application support
+- You want a WashU connection between engineering and the practice of medicine, including neurosurgery
+- An eligible engineering student could apply to the CINT Innovation Fellowship to prototype an original clinical surgical device
+
+NOT FOR (do not recommend when):
+- A general grant or investigator funding program — the pages do not list an award for faculty projects
+- Patent filing or licensing, which remain with OTM even though the fellowship teaches intellectual-property processes
+- Therapeutics, software-only tools, or work outside neuro-medical technologies
+
+ELIGIBILITY:
+The center page describes education for staff and students and does not publish a general investigator intake process. Questions go to Juliana Amaral Passipieri, PhD, Division Administrator for Neurotechnology. The 2027 CINT Innovation Fellowship application lists eligibility as rising third- or fourth-year full-time undergraduate engineering students and 2027 engineering graduates.
+
+CAVEATS:
+- The center page says applications are open for the 2027 CINT Innovation Fellowship. The linked application lists a January 15, 2027 deadline, program dates May 27–August 19, 2027, a $4,000 stipend, and a 40-hour-per-week time commitment. That deadline is for the student fellowship, not a center-wide investigator call.
+- The same application lists Notification of Award as March 12th, 2025, which does not match the 2027 cycle dates. Confirm current dates with the listed contact.
+- The center page reports 109 CINT Innovation Fellows trained, including 77 undergraduate engineering students and 33 neurosurgery fellows. It does not list investigator funding amounts.
+
+ACADEMIC RETURNS:
+- idea generation and valuation around neuro-medical technologies
+- neurosurgery–engineering collaboration on device development
+- a connection between academia and industry
+- a fellowship path for eligible engineering students to prototype a clinical surgical device
+
+PROBLEMS SOLVED:
+- education
+- prototype
+- collaboration
+
+SOURCE URLS:
+- https://neurosurgery.wustl.edu/center-for-innovation-in-neuroscience-and-technology-cint/
+- https://redcap.wustl.edu/redcap/surveys/?s=84YEY7JC7PARYJ3P
 
 ---
 
