@@ -1,6 +1,6 @@
 import type { Resource } from "../types/navigator";
 
-const VERIFIED = "2026-12-13";
+const VERIFIED = "2026-12-20";
 
 // Resource grouping metadata rules:
 // - needs: tag only capabilities the resource directly provides; prefer 1, max 2 except unusually integrated programs.
@@ -459,7 +459,7 @@ export const resources: Resource[] = [
     nextStates: ["s2", "s6", "s7"],
     status: "evergreen_program_verify_current_call",
     nextDeadline:
-      "2027-01-11 (JIT: application system reopens Dec 11, 2026 after upgrade; Nov 10 was the last 2026 date)",
+      "2027-01-11 (JIT monthly cycle; application system reopened Dec 11, 2026)",
     lastVerified: VERIFIED,
     sourceUrls: [
       "https://icts.wustl.edu/research-services/research-development-program/research-forum-program/",
@@ -1483,7 +1483,7 @@ export const resources: Resource[] = [
     ],
     nextStates: ["s6", "s8"],
     status: "evergreen_program_verify_current_call",
-    nextDeadline: null,
+    nextDeadline: "2027-05-31 (2027 rolling applications; Spring cohort starts Mar 1, 2027; Summer cohort starts Jun 7, 2027)",
     lastVerified: VERIFIED,
     sourceUrls: ["https://www.cortexstl.org/learn/entrepreneur-training/sq1-ignite"],
     contact: "info@cortexstl.org",
@@ -1569,7 +1569,7 @@ export const resources: Resource[] = [
     investigatorReturns: ["state-backed match on a real financing round"],
     nextStates: ["s9"],
     status: "evergreen_program_verify_current_call",
-    nextDeadline: "2027-02-05 (April 2027 cycle, 11:59 pm; portal reopens early December 2026)",
+    nextDeadline: "2027-02-05 (April 2027 cycle, 11:59 pm; portal reopens Dec 21, 2026)",
     lastVerified: VERIFIED,
     sourceUrls: [
       "https://www.missouritechnology.com/venture-capital-investments/mtc-idea-fund/",
@@ -1885,7 +1885,7 @@ export const resources: Resource[] = [
     nextStates: ["s8"],
     status: "evergreen_program_verify_current_call",
     nextDeadline: null,
-    lastVerified: VERIFIED,
+    lastVerified: "2026-12-13",
     sourceUrls: ["https://www.nia.nih.gov/research/sbir/about-nia-small-business-funding"],
     priority: "second",
     purposes: ["funding", "company"],
