@@ -107,7 +107,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -168,7 +168,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: closed_verify
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -224,7 +224,7 @@ COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
 NEXT DEADLINE: 2027-09-08 (Startup Connect 2027; invite-only)
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -276,7 +276,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -336,7 +336,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: closed_verify
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: therapeutic
 CONTEXT GATE: none
 
@@ -394,7 +394,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -451,7 +451,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: therapeutic
 CONTEXT GATE: none
 
@@ -517,7 +517,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -579,7 +579,7 @@ COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
 NEXT DEADLINE: 2027-05-31 (2027 rolling applications; Spring cohort starts Mar 1, 2027; Summer cohort starts Jun 7, 2027)
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -632,12 +632,12 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
 WHAT YOU GET:
-St. Louis-based venture capital. Current site describes initial checks roughly $100,000–$3.5 million and investing from seed through Series B.
+St. Louis-based venture capital. Current life sciences and health technology page describes initial investments of $250,000–$1,000,000 with opportunities for follow-on investment, focused on post-seed/pre-Series A companies.
 
 WHY AN INVESTIGATOR MIGHT CARE:
 Regional capital plus investor perspective — once there is an investable company, not a grant application.
@@ -686,7 +686,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -743,7 +743,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: yes
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -797,7 +797,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: only when context includes emergency-care
 
@@ -854,7 +854,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -911,7 +911,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -970,7 +970,7 @@ COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
 NEXT DEADLINE: 2027-01-08 (2027 cohort 1 request; cohort 2 request Feb 19, 2027)
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1021,7 +1021,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1083,7 +1083,7 @@ COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
 NEXT DEADLINE: 2027-01-11 (JIT monthly cycle; application system reopened Dec 11, 2026)
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1146,7 +1146,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: only when context includes industry-collaboration, industry-sponsored-research
 
@@ -1206,7 +1206,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: only when context includes digital-health, mhealth
 
@@ -1264,7 +1264,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1315,8 +1315,8 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-NEXT DEADLINE: 2027-02-05 (April 2027 cycle, 11:59 pm; portal reopens Dec 21, 2026)
-LAST VERIFIED: 2026-12-20
+NEXT DEADLINE: 2027-02-05 (April 2027 cycle, 11:59 pm; applications open)
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1371,7 +1371,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1425,7 +1425,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: closed_verify
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: therapeutic
 CONTEXT GATE: none
 
@@ -1486,7 +1486,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1537,7 +1537,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1592,7 +1592,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-12-13
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1645,7 +1645,7 @@ COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
 NEXT DEADLINE: 2027-01-05 (NIH SBIR/STTR standard due date; parent NOFOs PA-27-100 / PA-27-102)
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1704,7 +1704,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: device
 CONTEXT GATE: none
 
@@ -1759,7 +1759,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1810,7 +1810,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1864,7 +1864,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1923,7 +1923,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: yes
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -1976,7 +1976,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: yes
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -2034,7 +2034,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: yes
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -2086,7 +2086,7 @@ PRIORITY: second
 COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -2140,7 +2140,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: only when context includes cancer
 
@@ -2200,7 +2200,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -2257,7 +2257,7 @@ COMPANY REQUIRED: yes
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
 NEXT DEADLINE: 2027-02-03 (Spring 2027 initial application, 5:00 p.m. CT; applications open in January)
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -2311,7 +2311,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -2367,7 +2367,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
@@ -2424,7 +2424,7 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: only when context includes multicenter-trial
 
@@ -2482,7 +2482,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: therapeutic
 CONTEXT GATE: none
 
@@ -2543,12 +2543,12 @@ PRIORITY: unspecified
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: yes
 STATUS: evergreen_program_verify_current_call
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
 WHAT YOU GET:
-Translational funding for promising non-drug WashU technologies. Current OTM information says commitments are made in blocks up to $65,000; technically no overall maximum is stated.
+Translational funding for promising non-drug WashU technologies. Current OTM information says commitments are generally made in blocks up to $65,000; technically no overall maximum is stated.
 
 WHY AN INVESTIGATOR MIGHT CARE:
 Pays for work conventional academic grants may not prioritize but that can de-risk a technology. You do not need to start a company.
@@ -2566,7 +2566,7 @@ WashU researcher with an appointment covered by the IP policy; non-drug technolo
 
 CAVEATS:
 - This is not a drug-development program and does not fund startup-company expenses.
-- A single award commitment is up to $65,000; larger development plans may be staged through sequential awards.
+- A single award commitment is generally up to $65,000; larger development plans may be staged through sequential awards. Commitments greater than $65,000 can be made at the discretion of the Director of Technology Development and the Associate Vice Chancellor for Innovation and Commercialization and Managing Director of OTM.
 - The technology must already have proof of feasibility and be disclosed/assigned to WashU before an application.
 
 ACADEMIC RETURNS:
@@ -2580,7 +2580,7 @@ PROBLEMS SOLVED:
 - prototype
 
 FUNDING:
-Commitments in blocks up to $65,000 (verify current terms)
+Commitments generally in blocks up to $65,000; larger commitments possible at OTM leadership’s discretion (verify current terms)
 
 SOURCE URLS:
 - https://otm.wustl.edu/disclose-inventions/gap-fund/
@@ -2602,7 +2602,7 @@ PRIORITY: second
 COMPANY REQUIRED: no
 DISCLOSURE TYPICALLY NEEDED: no
 STATUS: evergreen
-LAST VERIFIED: 2026-12-20
+LAST VERIFIED: 2026-12-27
 MODALITY LOCK: none
 CONTEXT GATE: none
 
