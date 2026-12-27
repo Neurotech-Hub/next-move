@@ -1,6 +1,6 @@
 import type { Resource } from "../types/navigator";
 
-const VERIFIED = "2026-12-20";
+const VERIFIED = "2026-12-27";
 
 // Resource grouping metadata rules:
 // - needs: tag only capabilities the resource directly provides; prefer 1, max 2 except unusually integrated programs.
@@ -272,7 +272,7 @@ export const resources: Resource[] = [
     states: ["s6", "s7"],
     problemsSolved: ["funding", "de-risking", "prototype"],
     whatYouGet:
-      "Translational funding for promising non-drug WashU technologies. Current OTM information says commitments are made in blocks up to $65,000; technically no overall maximum is stated.",
+      "Translational funding for promising non-drug WashU technologies. Current OTM information says commitments are generally made in blocks up to $65,000; technically no overall maximum is stated.",
     whyYouMightCare:
       "Pays for work conventional academic grants may not prioritize but that can de-risk a technology. You do not need to start a company.",
     usefulWhen: [
@@ -287,10 +287,10 @@ export const resources: Resource[] = [
       "WashU researcher with an appointment covered by the IP policy; non-drug technology; proof of feasibility demonstrated; technology disclosed to OTM and properly assigned to WashU; reasonable probability of adequate IP protection. Applications/consideration are available year-round, including ad hoc proposals.",
     requiresDisclosure: true,
     companyRequired: false,
-    funding: "Commitments in blocks up to $65,000 (verify current terms)",
+    funding: "Commitments generally in blocks up to $65,000; larger commitments possible at OTM leadership’s discretion (verify current terms)",
     caveats: [
       "This is not a drug-development program and does not fund startup-company expenses.",
-      "A single award commitment is up to $65,000; larger development plans may be staged through sequential awards.",
+      "A single award commitment is generally up to $65,000; larger development plans may be staged through sequential awards. Commitments greater than $65,000 can be made at the discretion of the Director of Technology Development and the Associate Vice Chancellor for Innovation and Commercialization and Managing Director of OTM.",
       "The technology must already have proof of feasibility and be disclosed/assigned to WashU before an application.",
     ],
     investigatorReturns: [
@@ -1569,7 +1569,7 @@ export const resources: Resource[] = [
     investigatorReturns: ["state-backed match on a real financing round"],
     nextStates: ["s9"],
     status: "evergreen_program_verify_current_call",
-    nextDeadline: "2027-02-05 (April 2027 cycle, 11:59 pm; portal reopens Dec 21, 2026)",
+    nextDeadline: "2027-02-05 (April 2027 cycle, 11:59 pm; applications open)",
     lastVerified: VERIFIED,
     sourceUrls: [
       "https://www.missouritechnology.com/venture-capital-investments/mtc-idea-fund/",
@@ -1630,7 +1630,7 @@ export const resources: Resource[] = [
     states: ["s8", "s9"],
     problemsSolved: ["funding", "startup"],
     whatYouGet:
-      "St. Louis-based venture capital. Current site describes initial checks roughly $100,000–$3.5 million and investing from seed through Series B.",
+      "St. Louis-based venture capital. Current life sciences and health technology page describes initial investments of $250,000–$1,000,000 with opportunities for follow-on investment, focused on post-seed/pre-Series A companies.",
     whyYouMightCare:
       "Regional capital plus investor perspective — once there is an investable company, not a grant application.",
     usefulWhen: [
@@ -1885,7 +1885,7 @@ export const resources: Resource[] = [
     nextStates: ["s8"],
     status: "evergreen_program_verify_current_call",
     nextDeadline: null,
-    lastVerified: "2026-12-13",
+    lastVerified: VERIFIED,
     sourceUrls: ["https://www.nia.nih.gov/research/sbir/about-nia-small-business-funding"],
     priority: "second",
     purposes: ["funding", "company"],
