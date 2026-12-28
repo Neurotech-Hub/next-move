@@ -2,7 +2,7 @@
 
 Source: next-move
 Version: 0.2.0
-Program count: 45
+Program count: 50
 Last generated for Gem upload. Prefer this file (or resources-for-gem.pdf) over resources.json for conversational grounding.
 
 ## How the Gem should use this catalog
@@ -57,37 +57,42 @@ Last generated for Gem upload. Prefer this file (or resources-for-gem.pdf) over 
 12. Domain Expert Program (DEP) — id `dep`
 13. Emergency Care Research Core (ECRC) — id `ecrc`
 14. FDA Breakthrough Devices Program — id `fda-breakthrough-devices`
-15. Hope Center for Neurological Disorders — id `hope-center`
-16. I-Corps at NIH — id `nih-icorps`
-17. ICTS Regulatory Support Center (RSC) — id `icts-regulatory-support`
-18. ICTS Research Forum + CTRFP / Just-In-Time funding — id `icts`
-19. Joint Research Office for Contracts (JROC) — id `jroc`
-20. mHealth Research Core (mHRC) — id `mhealth-research-core`
-21. Missouri SBDC FAST / SBIR-STTR assistance — id `missouri-sbdc`
-22. Missouri Technology Corporation IDEA Fund — id `mtc-idea`
-23. NCATS Small Business Programs — id `ncats-sbir`
-24. Needleman Program (NPIC) — id `needleman-npic`
-25. NEURO360 / regional neuroscience innovation network — id `neuro360`
-26. Neurotech Hub — id `neurotech-hub`
-27. NIA Small Business — Alzheimer’s / ADRD and aging — id `nia-sbir`
-28. NIH SBIR/STTR small-business funding — id `nih-ninds-sbir`
-29. NINDS Translational Devices + Small Business Program — id `ninds-devices`
-30. NSF I-Corps — id `nsf-icorps`
-31. Osage University Partners (OUP) — id `oup`
-32. OTM — invention disclosure, evaluation, IP and licensing — id `otm-core`
-33. OTM Experts-in-Residence (XiR) — id `xir`
-34. OTM New Ventures / Entrepreneur-in-Residence — id `otm-eir`
-35. OTM Quick Start License — id `quick-start-license`
-36. RiverVest Venture Partners — id `rivervest`
-37. Siteman Investment Program Research Development Awards (SIP RDA) — id `siteman-sip-rda`
-38. Skandalaris In-Residence / IdeaBounce — id `skandalaris-ideabounce`
-39. Skandalaris Venture Competition (SVC) — id `skandalaris-svc`
-40. Skandalaris Venture Development — id `skandalaris-vd`
-41. Third Coast Foundry — id `third-coast-foundry`
-42. Trial-CARE — id `trial-care`
-43. VeritaScience — WashU + Deerfield — id `veritascience`
-44. Washington University Gap Fund — id `gap-fund`
-45. WashU Innovation — id `washu-innovation`
+15. FDA Office of Industry and Consumer Education (OICE) — id `fda-oice`
+16. Hope Center for Neurological Disorders — id `hope-center`
+17. Hope Center Viral Vectors Core — id `hope-center-viral-vectors`
+18. I-Corps at NIH — id `nih-icorps`
+19. ICTS Recruitment Enhancement Core — id `icts-recruitment-enhancement-core`
+20. ICTS Regulatory Support Center (RSC) — id `icts-regulatory-support`
+21. ICTS Research Forum + CTRFP / Just-In-Time funding — id `icts`
+22. Joint Research Office for Contracts (JROC) — id `jroc`
+23. mHealth Research Core (mHRC) — id `mhealth-research-core`
+24. Missouri SBDC FAST / SBIR-STTR assistance — id `missouri-sbdc`
+25. Missouri Technology Corporation IDEA Fund — id `mtc-idea`
+26. NCATS Small Business Programs — id `ncats-sbir`
+27. Needleman Program (NPIC) — id `needleman-npic`
+28. NEURO360 / regional neuroscience innovation network — id `neuro360`
+29. Neurotech Hub — id `neurotech-hub`
+30. NIA Small Business — Alzheimer’s / ADRD and aging — id `nia-sbir`
+31. NIH SBIR/STTR small-business funding — id `nih-ninds-sbir`
+32. NINDS Translational Devices + Small Business Program — id `ninds-devices`
+33. NSF I-Corps — id `nsf-icorps`
+34. Osage University Partners (OUP) — id `oup`
+35. OTM — invention disclosure, evaluation, IP and licensing — id `otm-core`
+36. OTM Experts-in-Residence (XiR) — id `xir`
+37. OTM New Ventures / Entrepreneur-in-Residence — id `otm-eir`
+38. OTM Quick Start License — id `quick-start-license`
+39. RiverVest Venture Partners — id `rivervest`
+40. Siteman Investment Program Research Development Awards (SIP RDA) — id `siteman-sip-rda`
+41. Skandalaris In-Residence / IdeaBounce — id `skandalaris-ideabounce`
+42. Skandalaris Venture Competition (SVC) — id `skandalaris-svc`
+43. Skandalaris Venture Development — id `skandalaris-vd`
+44. Third Coast Foundry — id `third-coast-foundry`
+45. Trial-CARE — id `trial-care`
+46. VeritaScience — WashU + Deerfield — id `veritascience`
+47. Washington University Gap Fund — id `gap-fund`
+48. WashU Animal Behavior Core — id `animal-behavior-core`
+49. WashU Innovation — id `washu-innovation`
+50. WashU Start-up Company Guide — id `washu-startup-company-guide`
 
 ---
 
@@ -895,6 +900,64 @@ SOURCE URLS:
 
 ---
 
+## PROGRAM: FDA Office of Industry and Consumer Education (OICE)
+
+ID: fda-oice
+ORGANIZATION: U.S. Food and Drug Administration (CDRH)
+OFFICIAL URL: https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-office-industry-and-consumer-education-oice
+CONTACT: AskOICE@fda.hhs.gov · 1(800) 638-2041 or (301) 796-7100
+LOCATION: national
+SCOPE: federal
+NEEDS ADDRESSED: expertise-mentorship
+INVENTION TYPES: devices-diagnostics
+DOMAINS: device, diagnostic
+JOURNEY STAGES: s6, s7, s8
+PRIORITY: second
+COMPANY REQUIRED: no
+DISCLOSURE TYPICALLY NEEDED: no
+STATUS: evergreen
+LAST VERIFIED: 2026-12-27
+MODALITY LOCK: none
+CONTEXT GATE: none
+
+WHAT YOU GET:
+FDA contact-center answers, by phone and email, to medical device and radiation-emitting product questions from industry and consumers, plus educational resources. OICE (formerly the Division of Industry and Consumer Education) generally responds to emails within 48 hours, excluding weekends and holidays. Related CDRH education includes Device Advice, CDRH Learn, and CDRH webinars and town halls.
+
+WHY AN INVESTIGATOR MIGHT CARE:
+A device project heading toward FDA submission can get informal regulatory education from FDA without waiting for a Breakthrough Devices designation. OICE complements the FDA Breakthrough Devices Program: Breakthrough is a voluntary designation and prioritized-review path for qualifying devices, while OICE answers general medical-device regulatory questions.
+
+USEFUL WHEN:
+- You have a medical-device regulatory question and want FDA’s education office
+- A device project is heading toward an FDA submission and you need orientation on laws, regulations, guidances, or policies
+- You want Device Advice, CDRH Learn, or CDRH webinar resources alongside a Breakthrough Devices inquiry
+
+NOT FOR (do not recommend when):
+- A Breakthrough Devices designation, Q-Submission, IDE, or marketing submission (see FDA Breakthrough Devices Program)
+- WashU IRB, IND, or IDE preparation (see ICTS Regulatory Support Center)
+- Drug or biologic questions outside medical devices and radiation-emitting electronic products
+
+ELIGIBILITY:
+Open contact for the medical device industry, consumers, patients, health care providers, and other members of the public with questions about medical devices and radiation-emitting electronic products. Email AskOICE@fda.hhs.gov 24 hours a day, 7 days a week. Phone hours are 9:00 am–12:30 pm and 1:00 pm–4:30 pm Eastern Time; press 2 for the Industry Team.
+
+CAVEATS:
+- OICE correspondence is informal communication. It is not an advisory opinion, does not necessarily represent FDA’s formal position, and does not bind the agency.
+- The office was renamed from the Division of Industry and Consumer Education (DICE) to the Office of Industry and Consumer Education (OICE). The current email is AskOICE@fda.hhs.gov.
+- This is regulatory education, not a WashU submission service and not a source of funding.
+
+ACADEMIC RETURNS:
+- informal FDA answers on medical-device regulatory questions
+- pointers to Device Advice, CDRH Learn, and CDRH webinars
+- orientation before a device submission or Breakthrough Devices request
+
+PROBLEMS SOLVED:
+- regulatory
+
+SOURCE URLS:
+- https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/contact-us-office-industry-and-consumer-education-oice
+- https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance
+
+---
+
 ## PROGRAM: Hope Center for Neurological Disorders
 
 ID: hope-center
@@ -953,6 +1016,74 @@ SOURCE URLS:
 
 ---
 
+## PROGRAM: Hope Center Viral Vectors Core
+
+ID: hope-center-viral-vectors
+ORGANIZATION: Hope Center for Neurological Disorders, WashU
+OFFICIAL URL: https://hopecenter.wustl.edu/cores/viral-vectors/
+CONTACT: Mingjie Li, PhD · lim@wustl.edu · 314-747-1123
+LOCATION: washu
+SCOPE: washu
+NEEDS ADDRESSED: build-test
+INVENTION TYPES: therapeutics, research-tools
+DOMAINS: therapeutic, research-tool
+JOURNEY STAGES: s1, s2, s3
+PRIORITY: second
+COMPANY REQUIRED: no
+DISCLOSURE TYPICALLY NEEDED: no
+STATUS: evergreen
+LAST VERIFIED: 2026-12-27
+MODALITY LOCK: none
+CONTEXT GATE: none
+
+WHAT YOU GET:
+Fee-for-service design, construction, and small- or large-scale packaging of lentiviral and AAV vectors, with special expertise in neuroscience applications. The core also provides marker-protein viruses for testing expression, basic reporter vectors, shRNA design or packaging, and shared molecular and cell-culture equipment. AAV serotypes 1, 2, 5, 6, 7, 8, and 9 are available, with CAB, SYN, and GFAP promoters and custom promoter constructs if needed. The core director’s page says current work is focused on lentiviral and AAV vectors for cell culture and in vivo preclinical experiments on the causes and treatments of nervous system disorders.
+
+WHY AN INVESTIGATOR MIGHT CARE:
+A neuroscience project that needs experimental gene delivery can get vector design and packaging without building that capability in the lab. This is early discovery and proof-of-principle infrastructure, not a clinical or commercial vector supply.
+
+USEFUL WHEN:
+- A neuroscience experiment needs a lentiviral or AAV vector designed, constructed, or packaged
+- You need reporter or marker viruses to test expression in a cell type or organ
+- Early discovery or proof-of-principle work needs gene delivery, including shRNA, in culture or in vivo
+
+NOT FOR (do not recommend when):
+- For-profit or human diagnostic applications — the core says vectors are not available for those uses
+- A substitute for Hope Center pilot funding or for OTM evaluation of a resulting invention
+- Device, software, or diagnostic projects that do not need viral gene delivery
+
+ELIGIBILITY:
+Washington University investigators on a fee-for-service basis. Investigators from nonprofit or academic institutions outside Washington University may also use core services. Users must provide a cost center number when requesting a new virus (required since July 2022). Investigators should obtain recombinant DNA approval from Environmental Health and Safety before using the vectors in their laboratories; labs without that approval can perform some experiments in the core with training and supervision by core staff.
+
+CAVEATS:
+- Vectors are not available for for-profit or human diagnostic applications.
+- AAV serotypes 7, 8, and 9 require an MTA from the University of Pennsylvania before use. First-time users of the listed Deisseroth optogenetics vectors must obtain an MTA from Stanford.
+- Preparation of a new virus can take 4–8 weeks, depending on subcloning complexity and transduction efficiency. Selected stock aliquots may be available immediately.
+- The core page lists optogenetics AAV aliquots at $200 ($128 for Hope Center faculty members). The charges page, marked pricing effective August 2025, lists an AAV optogenetics aliquot (100 μl) at $350. Confirm the current price with the core. Charges-page hood rates also differ between the table ($70/hour) and the service notes ($60/hour).
+- Hope Center cores are ICTS-affiliated and qualify for ICTS and Hope Center/ICTS Just-in-Time programs.
+
+ACADEMIC RETURNS:
+- designed and packaged lentiviral or AAV vectors for neuroscience experiments
+- expression and reporter data from culture or in vivo preclinical work
+- a path to ICTS or Hope Center JIT support for core use
+
+PROBLEMS SOLVED:
+- neuroscience
+- technical-development
+- preclinical-development
+
+FUNDING:
+Fee-for-service. The charges page (pricing effective August 2025) lists examples including simple subcloning $750, large-scale lentivirus prep $1,760, and large-scale AAV prep $3,450, before subsidy. Hope Center faculty member labs are eligible for a subsidy. Hope Center core users may be eligible for ICTS Just-in-Time awards of up to $5,000, or up to $10,000 from ICTS and the Hope Center for Hope Center faculty members.
+
+SOURCE URLS:
+- https://hopecenter.wustl.edu/cores/viral-vectors/
+- https://hopecenter.wustl.edu/places/viral-vectors-core-charges/
+- https://hopecenter.wustl.edu/places/viral-vectors-for-optogenetics/
+- https://hopecenter.wustl.edu/cores/
+- https://hopecenter.wustl.edu/people/mingjie-li-md-phd/
+
+---
+
 ## PROGRAM: I-Corps at NIH
 
 ID: nih-icorps
@@ -1002,6 +1133,67 @@ PROBLEMS SOLVED:
 
 SOURCE URLS:
 - https://seed.nih.gov/I-Corps-at-NIH
+
+---
+
+## PROGRAM: ICTS Recruitment Enhancement Core
+
+ID: icts-recruitment-enhancement-core
+ORGANIZATION: Institute of Clinical and Translational Sciences, WashU
+OFFICIAL URL: https://icts.wustl.edu/items/recruitment-enhancement-core-rec/
+CONTACT: PeChaz Clark · p.clark@wustl.edu · 314-362-1000
+LOCATION: washu
+SCOPE: washu
+NEEDS ADDRESSED: build-test, expertise-mentorship
+INVENTION TYPES: broad
+DOMAINS: therapeutic, device, diagnostic, software, clinical-workflow
+JOURNEY STAGES: s6, s7, s8
+PRIORITY: second
+COMPANY REQUIRED: no
+DISCLOSURE TYPICALLY NEEDED: no
+STATUS: evergreen
+LAST VERIFIED: 2026-12-27
+MODALITY LOCK: none
+CONTEXT GATE: none
+
+WHAT YOU GET:
+Recruitment planning and execution support for clinical studies. The Recruitment Enhancement Core (REC), located in the Regulatory Support Center, helps investigators meet or exceed recruitment targets by passing qualified participants to PIs and study coordinators. Services include strategic recruitment-plan development, access to the Research Participant Registry (over 20,000 potential participants queryable by inclusion and exclusion criteria), advertising development and placement, StudySearch listing, and, at Level 2, plan implementation, chart review, pre-screening, and community outreach. REC can also help investigators work with industry or government sponsors to seek additional recruitment funds when appropriate.
+
+WHY AN INVESTIGATOR MIGHT CARE:
+A clinical study can stall because eligible participants are hard to find. REC is the ICTS door for recruitment planning and a participant registry, so PIs and coordinators can focus on consenting and enrolling. A company is not required.
+
+USEFUL WHEN:
+- A clinical study needs a strategic recruitment plan or help meeting enrollment targets
+- You want Research Participant Registry referrals or StudySearch listing for a registered study
+- Recruitment feasibility is a risk before or during a human study
+
+NOT FOR (do not recommend when):
+- Preclinical or laboratory experiments with no human-participant recruitment
+- Multi-center trial startup, single-IRB, or master-agreement coordination (see Trial-CARE)
+- IRB, IND, or IDE submission work (see ICTS Regulatory Support Center)
+
+ELIGIBILITY:
+All Washington University investigators and ICTS members. Services are requested with the Volunteer for Health Study Registration Form. Contact PeChaz Clark for consultation or inquiries.
+
+CAVEATS:
+- Level 2 services are billed to the study; the page asks investigators to call 314-362-1000 for hourly rates. Level 1 fees are not listed on the REC page.
+- Levels of service are cumulative and include all lower-level services. Registered studies are posted on StudySearch.
+- REC supports recruitment and retention, including women and underrepresented minorities, and states that it follows regulatory and ethical standards. It does not replace IRB approval.
+
+ACADEMIC RETURNS:
+- a strategic recruitment plan
+- referrals from the Research Participant Registry
+- help meeting study recruitment and enrollment targets
+
+PROBLEMS SOLVED:
+- recruitment
+- enrollment
+- clinical-research
+- feasibility
+
+SOURCE URLS:
+- https://icts.wustl.edu/items/recruitment-enhancement-core-rec/
+- https://icts.wustl.edu/research-services/recruitment-support/
 
 ---
 
@@ -2587,6 +2779,75 @@ SOURCE URLS:
 
 ---
 
+## PROGRAM: WashU Animal Behavior Core
+
+ID: animal-behavior-core
+ORGANIZATION: Washington University in St. Louis
+OFFICIAL URL: https://sites.wustl.edu/animalbehaviorcore/
+CONTACT: Animal Behavior Core · animalbehaviorcore@wustl.edu
+LOCATION: washu
+SCOPE: washu
+NEEDS ADDRESSED: build-test, expertise-mentorship
+INVENTION TYPES: therapeutics, research-tools
+DOMAINS: therapeutic, research-tool
+JOURNEY STAGES: s1, s2, s3, s6
+PRIORITY: second
+COMPANY REQUIRED: no
+DISCLOSURE TYPICALLY NEEDED: no
+STATUS: evergreen
+LAST VERIFIED: 2026-12-27
+MODALITY LOCK: none
+CONTEXT GATE: none
+
+WHAT YOU GET:
+Behavioral characterization and analysis of rodent models, including study consultation, behavior data collection, animal handling, data management, and statistical and graphical analysis. Domains include social behavior, learning and memory, sensory and motor function, approach/avoidance, repetitive and restricted patterns, circadian rhythms, reward, and feeding. Services also include equipment training and rental, manuscript and grant writing, and behavioral test modification and development. Standard phenotyping protocols are listed on the phenotyping page; piloting and optimization of non-standard protocols is available.
+
+WHY AN INVESTIGATOR MIGHT CARE:
+Preclinical rodent work often needs behavioral evidence that a typical molecular lab is not set up to collect. The core can plan and run that testing so the investigator can stay focused on the scientific question. A company is not required.
+
+USEFUL WHEN:
+- A rodent model needs behavioral phenotyping for preclinical research
+- You need consultation on study planning, assays, or statistical analysis of behavior data
+- A non-standard behavioral protocol needs piloting or optimization
+
+NOT FOR (do not recommend when):
+- Human clinical studies or participant recruitment
+- Projects that do not use rodent behavioral models
+- A general neuroscience pilot-grant program — the funding page points to ICTS/Hope Center JIT core-usage funding
+
+ELIGIBILITY:
+Investigators at Washington University and other collaborating research institutions. New users are asked to complete the Services and Resources Consultation Form; studies ready to plan use the Study Information Form.
+
+CAVEATS:
+- The rates page says rates increased to $90/hour on January 1, 2023, and that study estimates are good for one year from the date prepared.
+- The Animal Behavior Core serves the WashU intellectual and developmental disabilities research community through a companion phenotyping core, the Model Systems Core’s Animal Behavior Subunit of the IDDRC.
+- The core also runs a monthly Behavior Journal Club and a monthly Behavior Special Topics seminar for WashU staff and trainees.
+
+ACADEMIC RETURNS:
+- rodent behavioral phenotyping data
+- study consultation and statistical or graphical analysis
+- preliminary preclinical evidence for papers or grants
+
+PROBLEMS SOLVED:
+- neuroscience
+- preclinical-development
+- feasibility
+
+FUNDING:
+Consultation for study planning, resources, and services is listed at no cost. The rates page lists behavioral phenotyping, statistical and graphical analysis, and phenotyping training at $90/hour, and equipment and space reservation at $45/hour. The core is an affiliated core of the ICTS/Hope Center Just-in-Time Core Usage Funding Program.
+
+SOURCE URLS:
+- https://sites.wustl.edu/animalbehaviorcore/
+- https://sites.wustl.edu/animalbehaviorcore/services/
+- https://sites.wustl.edu/animalbehaviorcore/services/behavioral-testing/
+- https://sites.wustl.edu/animalbehaviorcore/services/rates/
+- https://sites.wustl.edu/animalbehaviorcore/contact-2/
+- https://sites.wustl.edu/animalbehaviorcore/home-2/funding-opportunities/
+- https://sites.wustl.edu/animalbehaviorcore/home-2/affiliations/
+- https://sites.wustl.edu/animalbehaviorcore/abc-personnel/
+
+---
+
 ## PROGRAM: WashU Innovation
 
 ID: washu-innovation
@@ -2638,6 +2899,66 @@ SOURCE URLS:
 - https://innovation.washu.edu/
 - https://innovation.washu.edu/our-process/
 - https://innovation.washu.edu/our-ecosystem/
+
+---
+
+## PROGRAM: WashU Start-up Company Guide
+
+ID: washu-startup-company-guide
+ORGANIZATION: Washington University in St. Louis
+OFFICIAL URL: https://research.washu.edu/start-up-company-guide/
+CONTACT: COI Office · COI@wustl.edu · 314-747-4181
+LOCATION: washu
+SCOPE: washu
+NEEDS ADDRESSED: startup-support, expertise-mentorship
+INVENTION TYPES: broad
+DOMAINS: therapeutic, device, diagnostic, software, research-tool
+JOURNEY STAGES: s6, s7, s8
+PRIORITY: second
+COMPANY REQUIRED: no
+DISCLOSURE TYPICALLY NEEDED: no
+STATUS: evergreen
+LAST VERIFIED: 2026-12-27
+MODALITY LOCK: none
+CONTEXT GATE: none
+
+WHAT YOU GET:
+Official WashU guidance, outside the tech-transfer process, for faculty and staff establishing or investing in a start-up or pursuing SBIR/STTR or company-sponsored research. The guide covers conflicts of interest, agreements and contracts, required approvals, and applicable WashU policies, including CIRC/ICOIC, department chair, and Vice Chancellor for Research approvals, plus JROC and OTM agreements. It is meant to be used with the Faculty Fellows in Entrepreneurship and the Office of Research Integrity & Ethics / COI Office.
+
+WHY AN INVESTIGATOR MIGHT CARE:
+OTM New Ventures coaches founding teams on the company and license path. This guide is the complementary WashU map of conflicts, agreements, approvals, and SBIR/STTR constraints that sit outside tech transfer. Reading it early can prevent a faculty member from committing to a company, subcontract, or lab collaboration before the required reviews.
+
+USEFUL WHEN:
+- You are thinking about forming a company, licensing WashU IP to a start-up, or applying for SBIR/STTR
+- A start-up may sponsor research, use WashU facilities, or involve students, staff, or human subjects
+- You need to know which COI, chair, VCR, JROC, or OTM steps apply before the company interacts with WashU
+
+NOT FOR (do not recommend when):
+- Patent evaluation, filing, or licensing strategy — the guide says it does not address the tech-transfer process (see OTM)
+- Founder coaching, pitch work, or Entrepreneur-in-Residence placement (see OTM New Ventures)
+- A substitute for contacting the COI Office, Faculty Fellows, or OTM
+
+ELIGIBILITY:
+Faculty and staff considering a start-up, a university license, SBIR/STTR funding, or company-sponsored research. The guide asks investigators to contact the COI Office, Faculty Fellows, or OTM as early as possible, preferably before those activities begin.
+
+CAVEATS:
+- All SBIR/STTR proposals subcontracting to WashU, including Phase I, Phase II, and Fast Track, need CIRC/ICOIC approval. Provide the proposal to the Faculty Fellow and ORIE before submission.
+- Generally, WashU faculty may not serve as both PI at the company and PI at WashU on an SBIR/STTR; exceptions need prior CIRC/ICOIC and Vice Chancellor for Research approval.
+- When a WashU faculty member is a student’s mentor, graduate and undergraduate students are not allowed to perform work for either WashU or the company on SBIRs/STTRs.
+- Start-up company employees are typically not permitted to have access to or involvement with research animals; discuss special circumstances with IACUC. Non-WashU entity rates apply when a company uses core facilities, and only with appropriate agreements.
+- This document is guidance, not a determination. Committees that review the activity may ask the questions listed in the guide.
+
+ACADEMIC RETURNS:
+- a map of conflicts, agreements, and approvals before company–WashU interactions
+- clearer SBIR/STTR PI, student, and subcontract constraints
+- earlier contact with the COI Office, Faculty Fellows, JROC, and OTM
+
+PROBLEMS SOLVED:
+- startup
+- small-business
+
+SOURCE URLS:
+- https://research.washu.edu/start-up-company-guide/
 
 ---
 
